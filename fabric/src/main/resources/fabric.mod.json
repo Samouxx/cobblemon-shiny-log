@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemon_shiny_dex",
+  "version": "${version}",
+  "name": "Cobblemon Shiny Dex",
+  "description": "A Shiny Dex for Cobblemon: every shiny you catch or hatch, with its ball and date, in animated 3D.",
+  "authors": ["Samouxx"],
+  "contact": {
+    "sources": "https://github.com/Samouxx/cobblemon-shiny-dex",
+    "issues": "https://github.com/Samouxx/cobblemon-shiny-dex/issues"
+  },
+  "license": "MIT",
+  "icon": "cobblemon_shiny_dex_icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.samouxx.shinydex.fabric.ShinyDexFabric"],
+    "client": ["io.github.samouxx.shinydex.fabric.ShinyDexFabricClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.0"
+  }
+}

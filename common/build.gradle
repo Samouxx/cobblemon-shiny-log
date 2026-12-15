@@ -1,0 +1,11 @@
+architectury {
+    common(rootProject.enabled_platforms.split(","))
+}
+
+dependencies {
+    // Only for the @Environment annotations and the mixin classes, as in the Architectury template
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
+    modCompileOnly "com.cobblemon:mod:${rootProject.cobblemon_version}"
+    // Cobblemon is written in Kotlin: javac needs Kotlin's base classes to read its signatures
+    compileOnly "org.jetbrains.kotlin:kotlin-stdlib:${rootProject.kotlin_version}"
+}
