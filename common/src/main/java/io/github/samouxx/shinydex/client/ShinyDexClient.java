@@ -8,7 +8,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.world.entity.player.Player;
 
 public final class ShinyDexClient {
-    public static final KeyMapping KEY = new KeyMapping("key.cobblemon_shiny_dex.open", InputConstants.KEY_J, "key.categories.cobblemon_shiny_dex");
+    public static final KeyMapping KEY = new KeyMapping("key.cobblemon_shiny_log.open", InputConstants.KEY_J, "key.categories.cobblemon_shiny_log");
 
     private ShinyDexClient() {
     }

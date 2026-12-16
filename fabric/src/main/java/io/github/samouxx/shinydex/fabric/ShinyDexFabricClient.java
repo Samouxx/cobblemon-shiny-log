@@ -21,7 +21,7 @@ public final class ShinyDexFabricClient implements ClientModInitializer {
             if (ClientPlayNetworking.canSend(RequestDexPayload.TYPE)) {
                 ClientPlayNetworking.send(request);
             } else {
-                minecraft.player.displayClientMessage(Component.translatable("cobblemon_shiny_dex.server_missing"), true);
+                minecraft.player.displayClientMessage(Component.translatable("cobblemon_shiny_log.server_missing"), true);
             }
         });
         ClientPlayNetworking.registerGlobalReceiver(DexPayload.TYPE, (dex, context) -> ShinyDexClient.open(dex));

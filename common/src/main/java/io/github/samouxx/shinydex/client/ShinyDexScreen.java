@@ -56,7 +56,7 @@ public class ShinyDexScreen extends Screen {
     private Button next;
 
     public ShinyDexScreen(DexPayload dex) {
-        super(Component.translatable("cobblemon_shiny_dex.title"));
+        super(Component.translatable("cobblemon_shiny_log.title"));
         this.dex = dex;
         // Newest first; the ones owned before the mod was installed (no date) last
         this.entries = new ArrayList<>(dex.entries());
@@ -98,11 +98,11 @@ public class ShinyDexScreen extends Screen {
         graphics.fill(x, y, x + WIDTH, y + 18, 0xFFB7791F);
         graphics.drawString(font, title, x + 8, y + 5, 0xFFFFFFFF);
         graphics.drawString(font, dex.name(), x + WIDTH - 8 - font.width(dex.name()), y + 5, 0xFFFFFFFF);
-        Component summary = Component.translatable("cobblemon_shiny_dex.summary", entries.size(), species);
+        Component summary = Component.translatable("cobblemon_shiny_log.summary", entries.size(), species);
         graphics.drawString(font, summary, x + 8, y + 23, LABEL, false);
 
         if (entries.isEmpty()) {
-            Component empty = Component.translatable("cobblemon_shiny_dex.empty");
+            Component empty = Component.translatable("cobblemon_shiny_log.empty");
             graphics.drawString(font, empty, x + (WIDTH - font.width(empty)) / 2, y + HEIGHT / 2, TEXT, false);
         }
         int first = page * states.length;
@@ -128,7 +128,7 @@ public class ShinyDexScreen extends Screen {
         }
 
         previous.visible = next.visible = pages() > 1;
-        Component pageText = Component.translatable("cobblemon_shiny_dex.page", page + 1, pages());
+        Component pageText = Component.translatable("cobblemon_shiny_log.page", page + 1, pages());
         if (pages() > 1) {
             graphics.drawString(font, pageText, x + (WIDTH - font.width(pageText)) / 2, y + HEIGHT - 16, LABEL, false);
         }
@@ -149,7 +149,7 @@ public class ShinyDexScreen extends Screen {
         if (ball != null) {
             lines.add(ball.item().getDescription().copy().withStyle(net.minecraft.ChatFormatting.GRAY));
         }
-        lines.add(entry.time() == 0 ? Component.translatable("cobblemon_shiny_dex.no_date").withStyle(net.minecraft.ChatFormatting.GRAY)
+        lines.add(entry.time() == 0 ? Component.translatable("cobblemon_shiny_log.no_date").withStyle(net.minecraft.ChatFormatting.GRAY)
                 : Component.literal(DATE_TIME.format(Instant.ofEpochMilli(entry.time()))).withStyle(net.minecraft.ChatFormatting.GRAY));
         return lines;
     }
@@ -184,7 +184,7 @@ public class ShinyDexScreen extends Screen {
         } catch (RuntimeException | LinkageError e) {
             // A Cobblemon update changed its drawing code: show names only rather than crash the game
             modelsFailed = true;
-            LOGGER.error("Cobblemon Shiny Dex could not draw a 3D Pokémon, showing names only", e);
+            LOGGER.error("Cobblemon Shiny Log could not draw a 3D Pokémon, showing names only", e);
         } finally {
             pose.popPose();
             graphics.disableScissor();

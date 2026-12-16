@@ -28,7 +28,7 @@ import java.util.UUID;
 
 /** Server side: each player's log of shiny Pokémon, one JSON file per player in the world folder. */
 public final class ShinyDex {
-    public static final String MOD_ID = "cobblemon_shiny_dex";
+    public static final String MOD_ID = "cobblemon_shiny_log";
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final Gson GSON = new Gson();
     // Loaded logs, by player. Only touched on the server thread (Cobblemon events and payload handlers run there)
@@ -102,7 +102,7 @@ public final class ShinyDex {
                     return read(Files.readString(file, StandardCharsets.UTF_8));
                 } catch (IOException | RuntimeException e) {
                     // Keep the broken file as it is: saving an empty log over it would lose the player's history
-                    LOGGER.error("Cobblemon Shiny Dex could not read {}, the log stays empty until it is fixed", file, e);
+                    LOGGER.error("Cobblemon Shiny Log could not read {}, the log stays empty until it is fixed", file, e);
                     return new ArrayList<>();
                 }
             }
@@ -136,7 +136,7 @@ public final class ShinyDex {
             Files.writeString(temp, write(log), StandardCharsets.UTF_8);
             Files.move(temp, file, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
         } catch (IOException e) {
-            LOGGER.error("Cobblemon Shiny Dex could not save {}", file, e);
+            LOGGER.error("Cobblemon Shiny Log could not save {}", file, e);
         }
     }
 

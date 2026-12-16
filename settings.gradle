@@ -16,4 +16,4 @@ include("common")
 include("fabric")
 include("neoforge")
 
-rootProject.name = "cobblemon-shiny-dex"
+rootProject.name = "cobblemon-shiny-log"

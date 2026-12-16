@@ -25,7 +25,7 @@ final class ShinyDexNeoForgeClient {
             if (minecraft.getConnection().hasChannel(RequestDexPayload.TYPE)) {
                 PacketDistributor.sendToServer(request);
             } else {
-                minecraft.player.displayClientMessage(Component.translatable("cobblemon_shiny_dex.server_missing"), true);
+                minecraft.player.displayClientMessage(Component.translatable("cobblemon_shiny_log.server_missing"), true);
             }
         });
     }

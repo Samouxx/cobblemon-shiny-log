@@ -1,0 +1,10 @@
+{
+  "key.categories.cobblemon_shiny_log": "Cobblemon Shiny Log",
+  "key.cobblemon_shiny_log.open": "Open Shiny Log",
+  "cobblemon_shiny_log.title": "SHINY LOG",
+  "cobblemon_shiny_log.summary": "%s shinies, %s species",
+  "cobblemon_shiny_log.empty": "No shiny Pokémon yet. Good luck!",
+  "cobblemon_shiny_log.page": "%s / %s",
+  "cobblemon_shiny_log.no_date": "Owned before Shiny Log was installed",
+  "cobblemon_shiny_log.server_missing": "This server does not have Cobblemon Shiny Log."
+}

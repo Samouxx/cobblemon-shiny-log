@@ -1,31 +1,31 @@
 modLoader="javafml"
 loaderVersion="[4,)"
 license="MIT"
-issueTrackerURL="https://github.com/Samouxx/cobblemon-shiny-dex/issues"
+issueTrackerURL="https://github.com/Samouxx/cobblemon-shiny-log/issues"
 
 [[mods]]
-modId="cobblemon_shiny_dex"
+modId="cobblemon_shiny_log"
 version="${version}"
-displayName="Cobblemon Shiny Dex"
+displayName="Cobblemon Shiny Log"
 authors="Samouxx"
-logoFile="cobblemon_shiny_dex_icon.png"
-description='''A Shiny Dex for Cobblemon: every shiny you catch or hatch, with its ball and date, in animated 3D.'''
+logoFile="cobblemon_shiny_log_icon.png"
+description='''A Shiny Log for Cobblemon: every shiny you catch or hatch, with its ball and date, in animated 3D.'''
 
-[[dependencies.cobblemon_shiny_dex]]
+[[dependencies.cobblemon_shiny_log]]
 modId="neoforge"
 type="required"
 versionRange="[21.1,)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.cobblemon_shiny_dex]]
+[[dependencies.cobblemon_shiny_log]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.21.2)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.cobblemon_shiny_dex]]
+[[dependencies.cobblemon_shiny_log]]
 modId="cobblemon"
 type="required"
 versionRange="[1.8.0,)"

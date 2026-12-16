@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "id": "cobblemon_shiny_dex",
+  "id": "cobblemon_shiny_log",
   "version": "${version}",
-  "name": "Cobblemon Shiny Dex",
-  "description": "A Shiny Dex for Cobblemon: every shiny you catch or hatch, with its ball and date, in animated 3D.",
+  "name": "Cobblemon Shiny Log",
+  "description": "A Shiny Log for Cobblemon: every shiny you catch or hatch, with its ball and date, in animated 3D.",
   "authors": ["Samouxx"],
   "contact": {
-    "sources": "https://github.com/Samouxx/cobblemon-shiny-dex",
-    "issues": "https://github.com/Samouxx/cobblemon-shiny-dex/issues"
+    "sources": "https://github.com/Samouxx/cobblemon-shiny-log",
+    "issues": "https://github.com/Samouxx/cobblemon-shiny-log/issues"
   },
   "license": "MIT",
-  "icon": "cobblemon_shiny_dex_icon.png",
+  "icon": "cobblemon_shiny_log_icon.png",
   "environment": "*",
   "entrypoints": {
     "main": ["io.github.samouxx.shinydex.fabric.ShinyDexFabric"],
